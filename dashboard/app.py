@@ -28,7 +28,6 @@ ss = st.session_state
 ss.setdefault("running", False)
 ss.setdefault("last", None)
 
-# ---------------- Sidebar ----------------
 with st.sidebar:
     st.markdown("### ⚙️ EdgeMind AI")
     st.caption("Intelligence Without Internet")
@@ -85,7 +84,6 @@ def show_result(res):
     st.caption("Risk score = share of Random Forest trees voting 'failure'. It is not a calibrated probability.")
 
 
-# ---------------- Pages ----------------
 if page == "Dashboard Overview":
     cols = st.columns(5)
     with cols[0]: metric_card("Total readings", c["readings"])
